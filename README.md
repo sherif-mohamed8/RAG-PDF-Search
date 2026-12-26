@@ -97,7 +97,6 @@ Then upload a PDF and type your question. The embedding model is downloaded on t
 - **Osama Abo-Bakr**: [GitHub](https://github.com/Osama-Abo-Bakr) · [LinkedIn](https://www.linkedin.com/in/osama-abo-bakr-293614259)
 - **Ahmed Noshy**: [GitHub](https://github.com/NASO7Y) · [LinkedIn](https://www.linkedin.com/in/nos7y/)
 
-The project was first published at [NASO7Y/RAG-PDF-Search](https://github.com/NASO7Y/RAG-PDF-Search).
 
 ## Contact
 
